@@ -13,10 +13,6 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(column-number-mode t)
- '(company-quickhelp-color-background "black")
- '(company-quickhelp-color-foreground "white smoke")
- '(company-quickhelp-delay 1.5)
- '(company-quickhelp-mode t)
  '(doc-view-continuous t)
  '(geiser-guile-warning-level 'high)
  '(geiser-mode-smart-tab-p t)
@@ -103,7 +99,6 @@
   (setq company-quickhelp-color-foreground "white smoke")
   (setq company-quickhelp-delay 1.5)
   (company-quickhelp-mode t))
-
 
 
 ;;;; diff highlight
