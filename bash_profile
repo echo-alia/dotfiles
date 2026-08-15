@@ -1,7 +1,7 @@
 # login shell
 
-export GTK_THEME=Adwaita-dark
-export QT_QPA_PLATFORMTHEME=Adwaita-dark
+export GTK_THEME=Adwaita
+export QT_QPA_PLATFORMTHEME=Adwaita
 
 export PATH="$PATH:$HOME/bin:/opt/openoffice4/program"
 
